@@ -1,5 +1,3 @@
-# Plotting
-
 Images can be rendered at any moment by pressing "**F12**", but to further customize and make the image as publication ready as possible, it is also possible to add a legend and make the background transparent.
 
 Selecting image ratio:
