@@ -80,8 +80,10 @@ For example:
 
 # Loading the data
 
-Once the data are prepared, to import the `.csv` files, head to the two "**Browse**" fields in the **Data Input** section of **TRIDENT** and select the files prepared in the steps above.
+Once the data are prepared, to import the `.csv` files, go to the two "**Browse**" fields (highlighted by the blue boxes in the image below) in the **Data Input** section of **TRIDENT** and select the files prepared in the steps above.
 
 <p align="center">
   <img src=".\assets\importing_data.png" alt="Importing Data" width="700">
 </p>
+
+Finally press the "**Load Headers**" button to move to the labels configuration.
