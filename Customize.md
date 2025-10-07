@@ -32,12 +32,11 @@ Color palette choice from the "**Palette**" field:
 
 When finished press the "**Update Colors**" button to update the data cloud.
 
-<p align="center">
-    <img src=".\assets\final_visualization.png" alt="Palette Choice" width="600">
-</p>
+<!-- <p align="center">
+    <img src=".\assets\final_visualization.png" alt="Final Visualization" width="600">
+</p> -->
 
 > *Tip: on the Viewport Shading selection mode of blender select the Rendering mode to visualize it rendered in real-time with EEVEE*
-
 ><p align="center">
-    ><img src=".\assets\shading_view.png" alt="Palette Choice" width="600">
+    ><img src=".\assets\shading_view.png" alt="Shading View" width="600">
 ></p>
